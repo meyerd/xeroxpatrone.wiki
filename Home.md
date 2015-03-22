@@ -5,9 +5,9 @@ Now you can reset this little microchip inside the cartridge yourself.
 
 **Warning: I think using this will definitely void the warranty!**
 
-**UPDATES: Beware, that there might be a bug in the new XeroxpatroneV2 tool when writing chips with the EasyPC adapter. Until that issue is resolved, you might fall back to using the old command line software which also supports the Easy Adapter**
+**UPDATES: Beware, that there might be a bug in the new [XeroxpatroneV2](XeroxpatroneV2) tool when writing chips with the EasyPC adapter. Until that issue is resolved, you might fall back to using the old command line software which also supports the Easy Adapter**
 
-**UPDATES: Updated version 2 of the [XeroxpatroneV2 xeroxpatrone-tool]. Now has a graphical user interfaces and supports a new [UsbOnlyAdapter usb-only adapter].**
+**UPDATES: Updated version 2 of the [xeroxpatrone-tool](XeroxpatroneV2). Now has a graphical user interfaces and supports a new [usb-only adapter](UsbOnlyAdapter).**
 
 *[German/Deutsch](UebersichtDeutsch)*
 
