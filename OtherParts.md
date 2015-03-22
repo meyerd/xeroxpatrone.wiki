@@ -1,4 +1,4 @@
-## Flashing other printer parts =
+## Flashing other printer parts
 
 Pointers to specific pages for other parts of the printers that can be reprogrammed:
 
