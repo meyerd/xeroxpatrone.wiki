@@ -44,10 +44,16 @@
   * [Imaging Unit New PDU](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/dell_1320_PDU-ImageUnit.BIN)
 
 *Fuji Xerox DocuPrint C1110*
-  * [Black 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_black.bin)
-  * [Cyan 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_cyan.bin)
-  * [Magenta 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_magenta.bin)
-  * [Yellow 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_yellow.bin)
+  * [Black 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/fuji_c1110/fuji.c1110.black.bin)
+  * [Cyan 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/fuji_c1110/fuji.c1110.cyan.bin)
+  * [Magenta 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/fuji_c1110/fuji.c1110.magneta.bin)
+  * [Yellow 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/fuji_c1110/fuji.c1110%2Cyellow.bin)
+
+  * Old set (reported non working)
+     * [Black 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_black.bin)
+     * [Cyan 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_cyan.bin)
+     * [Magenta 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_magenta.bin)
+     * [Yellow 2000 Pages](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/fuji_docuprint_c1110_yellow.bin)
 
   * [Imaging Unit EEPROM](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/C1110%20new%20image%20unit.bin)
 
