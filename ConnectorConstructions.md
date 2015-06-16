@@ -12,6 +12,9 @@ This connector was taken out of a dead unit and can serve as a measurement refer
 
 ![xerox connector 3](https://github.com/meyerd/xeroxpatrone/raw/master/bins/old_googlecode_downloads/xerox%2520connector%25203.jpg)
 
+## SATA connector repurposed
+
+An old SATA connector can also be used [see here](https://github.com/meyerd/xeroxpatrone/issues/5)
 
 ## Lumberg Connector
 
